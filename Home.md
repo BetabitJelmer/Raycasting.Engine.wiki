@@ -4,4 +4,6 @@ Here's some food for how this all works:
 > * https://lodev.org/cgtutor/raycasting.html
 > * https://lodev.org/cgtutor/raycasting2.html
 > * https://lodev.org/cgtutor/raycasting3.html
-![](https://imgur.com/a/l7DQgRG)
+
+
+![Alt Text](https://media.giphy.com/media/QCbJ3zX0cPnKiMtNPJ/giphy-downsized-large.gif)
